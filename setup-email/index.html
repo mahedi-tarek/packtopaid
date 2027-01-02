@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' 'self'; font-src 'self'; img-src 'self'; script-src 'self'; form-action https://codflow.up.railway.app/setup-email">
+<title>CODFlow · Setup email preferences</title>
+<link href="/site.css" rel="stylesheet">
+<style>
+main{max-width:560px;margin:8vh auto;padding:22px}
+header{display:flex;gap:12px;align-items:center;padding-bottom:24px;font:bold 24px Arial}
+main h1{font-size:32px;margin-top:36px}
+main button{font-size:17px;padding:12px 16px;border:1px solid var(--leaf);border-radius:10px;margin:6px 4px 6px 0}
+#confirm{background:var(--leaf);color:white}
+small{display:block;margin-top:24px}
+</style>
+<main>
+<header><img width="40" height="40" src="/codflow.svg" alt="">CODFlow</header>
+<h1>Setup emails</h1>
+<p id="intro">Confirm up to five setup tips over 14 days, or unsubscribe from setup emails for your store.</p>
+<p lang="bn" id="bangla">১৪ দিনে সর্বোচ্চ পাঁচটি সেটআপ ইমেইল পেতে নিশ্চিত করুন। চাইলে এই স্টোরের সেটআপ ইমেইল বন্ধ করতে পারেন।</p>
+<form hidden method="post" action="https://codflow.up.railway.app/setup-email">
+<input type="hidden" name="token">
+<button id="confirm" name="intent" value="confirm">Confirm · নিশ্চিত করুন</button>
+<button name="intent" value="stop">Unsubscribe · বন্ধ করুন</button>
+</form>
+<p role="status"></p>
+<noscript>Enable JavaScript to manage your emails.</noscript>
+<small>CODFlow · Pack to Paid · packtopaid@gmail.com</small>
+</main>
+<script src="./preferences.js"></script>
+</html>
