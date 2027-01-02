@@ -98,6 +98,10 @@ for (const lang of ["bn", "en"]) {
     `<!doctype html>
 <html lang="${lang}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google-site-verification" content="TbP87c7pfafkqDZL5nfZRlXhpNDWfs51MCph_TCbNX0">
+<link rel="alternate" hreflang="x-default" href="https://packtopaid.com/">
+<meta property="og:url" content="https://packtopaid.com${home}"><meta property="og:type" content="website">
+<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"SoftwareApplication",name:"CODFlow",applicationCategory:"BusinessApplication",operatingSystem:"Shopify",url:"https://packtopaid.com"+home,inLanguage:lang,description:desc,installUrl:"https://apps.shopify.com/codflow-2",offers:plans.map(([name,price])=>({"@type":"Offer",name,price,priceCurrency:"USD"}))})}</script>
 <title>${title}</title><meta name="description" content="${desc}">
 <link rel="canonical" href="https://packtopaid.com${home}">
 <link rel="alternate" hreflang="en" href="https://packtopaid.com/en/"><link rel="alternate" hreflang="bn" href="https://packtopaid.com/">
