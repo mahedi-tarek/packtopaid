@@ -1,3 +1,4 @@
+import {pages,sitemap} from "./pages.mjs";
 import { writeFileSync } from "node:fs";
 for (const lang of ["bn", "en"]) {
   const bn = lang === "bn",
@@ -107,11 +108,11 @@ for (const lang of ["bn", "en"]) {
 <link rel="alternate" hreflang="en" href="https://packtopaid.com/en/"><link rel="alternate" hreflang="bn" href="https://packtopaid.com/">
 <meta property="og:image" content="https://packtopaid.com/merchant.webp"><meta property="og:title" content="${title}"><meta property="og:description" content="${desc}">
 <meta name="theme-color" content="#fcfaf4"><link rel="icon" href="/codflow.svg">
-<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/site.css?v=2">
 <script defer src="/measure.js"></script><script defer src="/site.js"></script>
 </head><body>
 <header><nav class="wrap">${brand}
-<div class="links"><a href="#demo">${t("Try the demo", "ডেমো")}</a><a href="#features">${t("Features", "ফিচার")}</a><a href="#plans">${t("Pricing", "প্ল্যান ও মূল্য")}</a><a href="/guide.html#learn">${t("Bangla tutorials", "ভিডিও গাইড")}</a></div>
+<div class="links"><a href="#demo">${t("Try the demo", "ডেমো")}</a><a href="${home}tools/">${t("Free tools","ফ্রি টুলস")}</a><a href="#features">${t("Features", "ফিচার")}</a><a href="#plans">${t("Pricing", "প্ল্যান ও মূল্য")}</a><a href="/guide.html#learn">${t("Bangla tutorials", "ভিডিও গাইড")}</a></div>
 <a class="lang" hreflang="${bn ? "en" : "bn"}" lang="${bn ? "en" : "bn"}" href="${other}"><svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" fill="none"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>${t("বাংলা", "English")}</a>
 ${install("header", t("Install free", "ফ্রি ইনস্টল"))}</nav></header>
 <main>
@@ -138,9 +139,12 @@ ${install("header", t("Install free", "ফ্রি ইনস্টল"))}</nav>
 <p>${t("Prices in USD. Try Growth or Pro free for 14 days.", "মূল্য মার্কিন ডলারে। Growth বা Pro প্রথম ১৪ দিন ফ্রি।")}</p>
 <div class="plans">${plans.map(([name, price, year, items]) => `<article><h3>${name}</h3><div><b>$${price}</b> / ${t("month", "মাস")}</div><small>${year === "0" ? t("No subscription fee", "সাবস্ক্রিপশন ফি নেই") : t("Or $" + year + " per year", "অথবা বছরে $" + year)}</small><ul>${items.map((x) => "<li>" + x + "</li>").join("")}</ul>${install("plan_" + name.toLowerCase(), t("Install on Shopify", "Shopify-তে ইনস্টল করুন"))}</article>`).join("")}</div>
 <small>${t("Choose your plan after installing. On Free, COD orders pause at the limit until next month or an upgrade.", "ইনস্টলের পর প্ল্যান বেছে নিন। ফ্রি প্ল্যানের সীমা শেষ হলে পরের মাস পর্যন্ত সিওডি অর্ডার বন্ধ থাকে। চাইলে তার আগেই আপগ্রেড করতে পারেন।")}</small></section>
+${pages({lang,home,other,brand,install,t,arrow})}
 </main>
 <dialog><button id="close">${t("Close", "বন্ধ করুন")} ×</button><img alt=""></dialog>
 <footer><div class="wrap">${brand}<span>© Pack to Paid</span><a href="mailto:packtopaid@gmail.com">packtopaid@gmail.com</a><a href="/guide.html">${t("Bangla guide", "বাংলা গাইড")}</a><a href="https://codflow.up.railway.app/privacy">${t("Privacy", "গোপনীয়তা")}</a><button data-consent>${t("Analytics settings", "অ্যানালিটিক্স সেটিংস")}</button></div></footer>
 </body></html>`,
   );
 }
+
+sitemap()
