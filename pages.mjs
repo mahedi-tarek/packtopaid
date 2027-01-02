@@ -55,7 +55,7 @@ export function pages({ lang, home, other, brand, install, t, arrow }) {
 <a class="lang" href="${other}${path}">${t("বাংলা", "English")}</a>${install("header", t("Install free", "ফ্রি ইনস্টল"))}</nav></header>
 <main><div class="wrap resource"><a href="${home}">CODFlow</a> / ${tool ? `<a href="${home}tools/">${hub}</a>` : type === "Article" ? learn : hub}
 <h1>${title}</h1><p>${description}</p>${content}</div>${library}</main>
-<footer><div class="wrap">${brand}<a href="/guide.html#learn">${t("Bangla videos", "বাংলা ভিডিও")}</a><a href="mailto:packtopaid@gmail.com">packtopaid@gmail.com</a><a href="https://codflow.up.railway.app/privacy">${t("Privacy", "গোপনীয়তা")}</a><button data-consent>${t("Analytics settings", "অ্যানালিটিক্স সেটিংস")}</button></div></footer></body></html>`,
+<footer><div class="wrap">${brand}<a href="/guide.html#learn">${t("Bangla videos", "বাংলা ভিডিও")}</a><a href="mailto:packtopaid@gmail.com">packtopaid@gmail.com</a><a href="https://app.packtopaid.com/privacy">${t("Privacy", "গোপনীয়তা")}</a><button data-consent>${t("Analytics settings", "অ্যানালিটিক্স সেটিংস")}</button></div></footer></body></html>`,
     );
   }
   const video = (i) =>

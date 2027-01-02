@@ -142,7 +142,7 @@ ${install("header", t("Install free", "ফ্রি ইনস্টল"))}</nav>
 ${pages({lang,home,other,brand,install,t,arrow})}
 </main>
 <dialog><button id="close">${t("Close", "বন্ধ করুন")} ×</button><img alt=""></dialog>
-<footer><div class="wrap">${brand}<span>© Pack to Paid</span><a href="mailto:packtopaid@gmail.com">packtopaid@gmail.com</a><a href="/guide.html">${t("Bangla guide", "বাংলা গাইড")}</a><a href="https://codflow.up.railway.app/privacy">${t("Privacy", "গোপনীয়তা")}</a><button data-consent>${t("Analytics settings", "অ্যানালিটিক্স সেটিংস")}</button></div></footer>
+<footer><div class="wrap">${brand}<span>© Pack to Paid</span><a href="mailto:packtopaid@gmail.com">packtopaid@gmail.com</a><a href="/guide.html">${t("Bangla guide", "বাংলা গাইড")}</a><a href="https://app.packtopaid.com/privacy">${t("Privacy", "গোপনীয়তা")}</a><button data-consent>${t("Analytics settings", "অ্যানালিটিক্স সেটিংস")}</button></div></footer>
 </body></html>`,
   );
 }
