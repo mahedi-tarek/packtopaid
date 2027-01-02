@@ -96,3 +96,4 @@ body:has(dialog[open]){overflow:hidden}
 .phone img{bottom:-6.5%}
 .copy small{max-width:480px}
 @media(min-width:851px) and (max-width:1100px){h1{font-size:4.9vw}}
+.links{flex-wrap:wrap;row-gap:6px}
